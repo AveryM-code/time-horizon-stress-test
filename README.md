@@ -1,4 +1,7 @@
 # Stress-testing METR's time-horizon trend 
+
+**Live dashboard:** _https://metr-th1-stress-test.streamlit.app/_
+
 [METR](https://metr.org) measures how long a task an AI agent can complete, in terms of how long the task takes a skilled human, and finds that this **time horizon** has doubled about every 7 months since 2019 ([Kwa et al., 2025](https://arxiv.org/abs/2503.14499)). The finding is widely cited in AI forecasting and policy discussions. It also rests on a chain of analysis choices: which models to fit, from what date, at what success rate, with which tasks and weights.
 
 This interactive dashboard re-implements METR's analysis from scratch, using the run-level data and per-task counts METR has published, and lets you change each of those choices to see how much the doubling time moves.
