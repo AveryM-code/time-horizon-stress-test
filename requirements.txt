@@ -1,0 +1,6 @@
+# Runtime dependencies (tested with Python 3.14; Python 3.12 or newer required)
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.1.2
+numpy==2.5.5
+PyYAML==6.0.4

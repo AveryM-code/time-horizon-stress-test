@@ -1,0 +1,24 @@
+# A plain "printed archive" look: paper background, dark ink, serif type, square corners.
+# The charts in charts.py use the same colors.
+[theme]
+base = "light"
+primaryColor = "#4a453e"
+backgroundColor = "#f4f1ea"
+secondaryBackgroundColor = "#e8e4d9"
+textColor = "#2c2924"
+borderColor = "#4a453e"
+linkColor = "#2c2924"
+linkUnderline = true
+font = "Georgia, 'Times New Roman', serif"
+headingFontWeights = 700
+baseRadius = "0px"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#efebdf"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

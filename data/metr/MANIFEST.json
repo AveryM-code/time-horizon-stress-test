@@ -1,0 +1,56 @@
+{
+  "description": "Frozen copy of METR's Time Horizon 1.0 and 1.1 data, used by this dashboard. These files are final: METR's eval-analysis-public repository has not changed since the commit below, and on 2026-09-08 METR marked its time-horizons page as no longer actively updated.",
+  "repository": "https://github.com/METR/eval-analysis-public",
+  "commit": "52cb829c7a2efb2d659285c4b1768d191d97f8d2",
+  "commitDate": "2026-03-06T00:59:28Z",
+  "page": "https://metr.org/time-horizons/",
+  "pageLastUpdated": "2026-09-08",
+  "license": "All files were published by METR (https://metr.org) and are used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). METR's time-horizons page states: \"The data and plots on this page are licensed under CC BY 4.0. Please attribute to METR.\" The eval-analysis-public repository itself does not include a LICENSE file.",
+  "files": [
+    {
+      "path": "time-horizon-1-1/runs.jsonl.gz",
+      "source": "https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829c7a2efb2d659285c4b1768d191d97f8d2/reports/time-horizon-1-1/data/raw/runs.jsonl",
+      "retrievedAt": "2026-12-08T03:46:23+00:00",
+      "sha256": "609f904f4b6ae32129388da89d036e00bac511ad94223d2be1e58fc2b45b55cd",
+      "bytes": 15008064,
+      "contents": "One row per run of each agent on each Time Horizon 1.1 task, for agents released up to 2026-02-05",
+      "note": "gzip-compressed copy; sha256 and bytes are of the uncompressed original"
+    },
+    {
+      "path": "time-horizon-1-0/runs.jsonl.gz",
+      "source": "https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829c7a2efb2d659285c4b1768d191d97f8d2/reports/time-horizon-1-0/data/raw/runs.jsonl",
+      "retrievedAt": "2026-12-08T03:46:23+00:00",
+      "sha256": "f489d11728909937dad99ba1ed2d7c40efe12a766891e67dbc7c2486a3311236",
+      "bytes": 24022538,
+      "contents": "One row per run of each agent on each Time Horizon 1.0 task",
+      "note": "gzip-compressed copy; sha256 and bytes are of the uncompressed original"
+    },
+    {
+      "path": "release_dates.yaml",
+      "source": "https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829c7a2efb2d659285c4b1768d191d97f8d2/data/external/release_dates.yaml",
+      "retrievedAt": "2026-12-08T03:46:23+00:00",
+      "sha256": "317b92915df5bf935908567a857116bcf6f0c7686ef8b0840897ed04a29232bc",
+      "bytes": 2442,
+      "contents": "Release date of each agent in the two run files",
+      "note": ""
+    },
+    {
+      "path": "task_results_1_1.yaml",
+      "source": "https://metr.org/assets/task_results_1_1.yaml",
+      "retrievedAt": "2026-12-08T05:40:41+00:00",
+      "sha256": "4f85fbf03cbf8b43af102ff17db6bbb4963b3c98784e90f81fb71a146cf26b07",
+      "bytes": 686419,
+      "contents": "Successes and runs of each agent on each Time Horizon 1.1 task, with release dates. The only source for Gemini 3.1 Pro, GPT-5.4 and Claude Mythos Preview (early), which are not in the run files.",
+      "note": ""
+    },
+    {
+      "path": "benchmark_results_1_1.yaml",
+      "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "retrievedAt": "2026-12-08T03:46:23+00:00",
+      "sha256": "aae31902b0519a4da73e16643915e5e8aca13cd3315c3aac893ce3d6dfe92ad9",
+      "bytes": 16255,
+      "contents": "METR's own published horizon estimates and doubling times, used only to check this project's re-implementation",
+      "note": "Unchanged when checked again on 2026-12-08T05:40:41+00:00"
+    }
+  ]
+}
